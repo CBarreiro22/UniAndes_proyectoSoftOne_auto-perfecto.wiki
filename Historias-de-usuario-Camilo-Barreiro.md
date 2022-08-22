@@ -2,7 +2,7 @@
 
 <table align="center">
 <tr align="center">
-<th width="20.33%">Codigo</th>
+<th width="16.33%">Codigo</th>
 <th width="33.33%">Nombre</th>
 <th width="33.33%">Descripcion</th>
 </tr>
