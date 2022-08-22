@@ -1,6 +1,6 @@
 # ProyectoSoftOne Auto Perfecto
 
-## Imtegrantes 
+## Integrantes 
 | Nombre                 | Correo                       |
 |------------------------|------------------------------|
 | Lara Simonetti | l.simonetti@uniandes.edu.co |
