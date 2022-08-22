@@ -1,6 +1,7 @@
 ### Historias de Usuario
 
-<table width="50">
+<div width="50%">
+<table>
 <tr align="center">
 <th width="10.33%">Codigo</th>
 <th width="16.33%">Nombre</th>
@@ -12,6 +13,7 @@
 <td><p align="justify">Como usuario quiero registrar mi vehículo para detallar las acciones de mantenimiento en el.</p></td>
 </tr>
 </table>
+</div>
 
 ### Inspección
 | Criterio      | Comentario       |
