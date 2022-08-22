@@ -15,5 +15,4 @@
 | [HU013](HU013) | Buscar xxx | xxx | <<@usuario>> |
 | [HU014](HU014) | Crear xxx | xxx | <<@usuario>> |
 | [HU015](HU015) | Editar xx | xxx | <<@usuario>> |
-| [HU016](HU016) | Borrar xxx | xx. | <<@usuario>> |
-~                                                                                                                                                                                                                                    
+| [HU016](HU016) | Borrar xxx | xx. | <<@usuario>> |                                                                                                                                                                                                                                
