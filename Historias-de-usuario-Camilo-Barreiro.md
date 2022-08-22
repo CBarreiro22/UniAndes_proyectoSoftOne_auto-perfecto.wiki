@@ -1,9 +1,9 @@
 ### Historias de Usuario
 
-<div width="50%">
+<div>
 <table>
 <tr align="center">
-<th width="10.33%">Codigo</th>
+<th width="5.33%">Codigo</th>
 <th width="16.33%">Nombre</th>
 <th width="20.33%">Descripcion</th>
 </tr>
