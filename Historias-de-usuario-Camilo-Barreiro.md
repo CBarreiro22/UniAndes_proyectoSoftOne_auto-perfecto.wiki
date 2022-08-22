@@ -1,24 +1,7 @@
 ### Historias de Usuario
-
-<div>
-<table>
-<tr align="center">
-<th width="5.33%">Codigo</th>
-<th width="10.33%">Nombre</th>
-<th width="20.33%">Descripcion</th>
-</tr>
-<tr align="center">
-<th>HU001</th>
-<td>Registrar un vehículo</td>
-<td><p align="justify">Como usuario quiero registrar mi vehículo para detallar las acciones de mantenimiento en el</p></td>
-</tr>
-<tr align="center">
-<th>HU001</th>
-<td>Registrar un vehículo</td>
-<td><p align="justify">Como usuario quiero registrar mi vehículo para detallar las acciones de mantenimiento en el</p></td>
-</tr>
-</table>
-</div>
+* **HU001-Registrar un vehículo-**Como usuario quiero registrar mi vehículo para detallar las acciones de mantenimiento en el.
+* **HU002-Editar información del vehículo-**Como usuario quiero editar la información de mi vehículo ya sea para actualizar o corregir la información
+* **HU003-Borrar vehículo-**Como usuario quiero borrar la información de mi vehículo para actualizar o cuando ya no requiera el uso de la información
 
 ### Inspección
 | Criterio      | Comentario       |
