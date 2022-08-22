@@ -1,6 +1,6 @@
 ### Historias de Usuario
 
-<table align="left" width="50%">
+<table width="50%">
 <tr align="center">
 <th width="10.33%">Codigo</th>
 <th width="16.33%">Nombre</th>
