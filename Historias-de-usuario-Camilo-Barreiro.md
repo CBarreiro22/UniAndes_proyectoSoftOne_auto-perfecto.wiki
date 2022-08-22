@@ -2,9 +2,9 @@
 
 <table>
 <tr align="center">
-<th>Nombre</th>
-<th>Nombre</th>
-<th>Nombre</th>
+<th with="33.33%">Codigo</th>
+<th with="33.33%">Nombre</th>
+<th with="33.33%">Descripcion</th>
 </tr>
 <tr>
 <th>HU001</th>
