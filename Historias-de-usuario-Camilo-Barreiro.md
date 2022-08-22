@@ -7,9 +7,9 @@
 <th>Nombre</th>
 </tr>
 <tr>
-<p align="justify"></p>
-</td>
-<td></td>
+<th>HU001</th>
+<td>Registrar un vehículo</td>
+<td><p align="justify">Como usuario quiero registrar mi vehículo para detallar las acciones de mantenimiento en el.</p></td>
 </tr>
 </table>
 
