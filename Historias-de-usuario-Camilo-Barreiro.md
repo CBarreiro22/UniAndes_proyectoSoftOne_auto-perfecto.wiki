@@ -11,7 +11,7 @@
 ### Inspección
 | Criterio      | Comentario       |
 |---------------|------------------|
-| Forma         |<<>> |
+| Forma         |<<>> sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss|
 | Completo      |<<>> |
 | Consistente   | <<>>|
 | Independiente | <<>> |
