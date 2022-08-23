@@ -20,3 +20,5 @@
 | Completo      |<<>> |
 | Consistente   | <<>>|
 | Independiente | <<>> |
+
+Hola
